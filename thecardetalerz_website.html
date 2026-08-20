@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Car Detalerz | Premium Car Detailing in Udhampur</title>
+<meta name="description" content="The Car Detalerz - premium car detailing, paint protection and professional car care in Udhampur, Jammu and Kashmir.">
+<link rel="canonical" href="https://www.thecardetalerz.com/">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:#070707;color:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(5,5,5,.82);backdrop-filter:blur(14px);border-bottom:1px solid #222;padding:16px 6%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}.logo span{color:#e11d2e}
+nav ul{display:flex;gap:28px;list-style:none}nav li a{color:#ddd;font-weight:600}nav li a:hover{color:#e11d2e}
+.nav-btn,.btn{display:inline-block;background:#e11d2e;color:#fff;font-weight:800;border-radius:8px;padding:13px 21px;transition:.25s}
+.btn:hover,.nav-btn:hover{background:#ff3444;transform:translateY(-2px)}
+.hero{min-height:100vh;padding:130px 7% 70px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 30%,#3b0a0e 0,#160609 22%,#070707 60%)}
+.hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #3a1518;border-radius:50%;right:-150px;bottom:-180px;box-shadow:0 0 0 60px #16080a,0 0 0 120px #100608}
+.hero-content{position:relative;z-index:2;max-width:850px}
+.kicker{color:#e11d2e;text-transform:uppercase;letter-spacing:4px;font-weight:800;font-size:14px}
+.hero h1{font-size:clamp(52px,8vw,96px);line-height:.92;text-transform:uppercase;margin:18px 0 24px;font-weight:950}
+.hero h1 span{color:#e11d2e}.hero p{max-width:650px;color:#bbb;font-size:19px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn-outline{background:#111;border:1px solid #444}.btn-outline:hover{border-color:#e11d2e}
+.hero-badge{margin-top:34px;display:flex;gap:25px;flex-wrap:wrap;color:#aaa}.hero-badge strong{display:block;color:#fff;font-size:18px}
+section{padding:90px 7%}.section-title{text-align:center;max-width:760px;margin:0 auto 50px}.section-title small{color:#e11d2e;letter-spacing:3px;font-weight:800}.section-title h2{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:10px 0}.section-title p{color:#999}
+.services{background:#0d0d0d}.grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:linear-gradient(145deg,#181818,#101010);border:1px solid #282828;border-radius:16px;padding:30px;transition:.3s}.card:hover{transform:translateY(-7px);border-color:#e11d2e}
+.icon{font-size:38px;margin-bottom:14px}.card h3{font-size:21px;margin-bottom:8px}.card p{color:#999}
+.about{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-visual{min-height:430px;border-radius:20px;border:1px solid #292929;background:linear-gradient(145deg,#242424,#090909);display:flex;align-items:center;justify-content:center;font-size:100px;box-shadow:inset 0 0 80px rgba(225,29,46,.08)}
+.about h2{font-size:clamp(38px,5vw,58px);line-height:1.02;margin:10px 0 20px}.about h2 span{color:#e11d2e}.about p{color:#aaa;margin-bottom:16px}
+.why{background:#0d0d0d}.why .card{text-align:center}.number{color:#e11d2e;font-size:34px;font-weight:900}
+.reviews{background:#080808}.review-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review-card{background:linear-gradient(145deg,#181818,#0f0f0f);border:1px solid #292929;border-radius:18px;padding:30px;transition:.3s}
+.review-card:hover{transform:translateY(-8px);border-color:#e11d2e;box-shadow:0 15px 40px rgba(0,0,0,.4)}
+.stars{color:#ffc107;font-size:23px;letter-spacing:3px;margin-bottom:18px}.review-card p{color:#ddd;font-size:18px;line-height:1.7;min-height:85px}
+.review-author{display:flex;align-items:center;gap:14px;margin-top:25px;padding-top:20px;border-top:1px solid #292929}
+.review-avatar{width:48px;height:48px;border-radius:50%;background:#e11d2e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px}
+.review-author h3{font-size:16px}.review-author span{color:#888;font-size:12px}.review-button{text-align:center;margin-top:42px}
+.gallery{background:#0d0d0d}.gallery-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:230px;gap:14px}
+.gallery-item{border-radius:16px;overflow:hidden;position:relative;background:linear-gradient(145deg,#272727,#0b0b0b);border:1px solid #292929;display:flex;align-items:end;padding:22px;font-weight:800;font-size:18px}
+.gallery-item:first-child{grid-row:span 2}.gallery-item:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 35%,rgba(255,255,255,.15),transparent 35%),linear-gradient(145deg,rgba(225,29,46,.18),transparent 55%)}.gallery-item span{position:relative;z-index:1}
+.cta{text-align:center;background:linear-gradient(135deg,#30080c,#090909)}.cta h2{font-size:clamp(36px,6vw,64px);line-height:1.05;margin-bottom:15px}.cta p{color:#aaa;margin-bottom:28px}
+.contact{max-width:1150px;margin:auto}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.contact-card{text-align:center;background:#151515;border:1px solid #292929;border-radius:16px;padding:30px}.contact-card .icon{font-size:35px}.contact-card p{color:#aaa}.contact-card a:hover{color:#e11d2e}
+footer{text-align:center;padding:32px 20px;background:#040404;border-top:1px solid #222;color:#777}footer strong{color:#fff}
+@media(max-width:850px){nav ul{display:none}.grid,.review-grid,.contact-grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item:first-child{grid-row:span 1}}
+@media(max-width:550px){section{padding:70px 5%}.grid,.review-grid,.contact-grid,.gallery-grid{grid-template-columns:1fr}.hero h1{font-size:54px}.hero-badge{gap:16px}.nav-btn{padding:9px 12px;font-size:13px}.gallery-grid{grid-auto-rows:180px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#home">THE CAR <span>DETALERZ</span></a>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Our Work</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-btn" href="tel:6005516878">Call Now</a>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="kicker">Premium Car Detailing • Udhampur</div>
+    <h1>Your Car.<br><span>Our Passion.</span></h1>
+    <p>Premium car detailing, paint protection and professional car care that brings out the best in every vehicle.</p>
+    <div class="buttons">
+      <a class="btn" href="tel:6005516878">📞 Book Your Service</a>
+      <a class="btn btn-outline" href="#services">Explore Services</a>
+    </div>
+    <div class="hero-badge">
+      <div><strong>01</strong>Professional Care</div>
+      <div><strong>02</strong>Premium Finish</div>
+      <div><strong>03</strong>Udhampur Location</div>
+    </div>
+  </div>
+</header>
+
+<section class="services" id="services">
+  <div class="section-title">
+    <small>WHAT WE DO</small>
+    <h2>Premium Car Care</h2>
+    <p>Professional services designed to clean, restore, protect and enhance your vehicle.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">🚘</div><h3>Car Detailing</h3><p>Detailed interior and exterior care for a fresh, premium finish.</p></div>
+    <div class="card"><div class="icon">✨</div><h3>Exterior Detailing</h3><p>Deep exterior cleaning and finishing to bring back the shine.</p></div>
+    <div class="card"><div class="icon">🧼</div><h3>Interior Cleaning</h3><p>Careful cleaning of seats, carpets, dashboard and interior surfaces.</p></div>
+    <div class="card"><div class="icon">💎</div><h3>Paint Polishing</h3><p>Enhance gloss and improve the appearance of your vehicle's paintwork.</p></div>
+    <div class="card"><div class="icon">🛡️</div><h3>Paint Protection</h3><p>Professional protection solutions to help maintain your car's finish.</p></div>
+    <div class="card"><div class="icon">🔥</div><h3>Premium Car Care</h3><p>A complete detailing experience with attention to the smallest details.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div class="about-visual">🚘</div>
+    <div>
+      <div class="kicker">ABOUT THE CAR DETALERZ</div>
+      <h2>We Don't Just Clean Cars.<br><span>We Detail Them.</span></h2>
+      <p>The Car Detalerz is your trusted destination for premium car detailing and paint protection services.</p>
+      <p>We are committed to restoring, protecting and enhancing the appearance of every vehicle with professional care and attention to detail.</p>
+      <a class="btn" href="tel:6005516878">Call 6005516878</a>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="section-title"><small>WHY CHOOSE US</small><h2>Built Around Your Car</h2></div>
+  <div class="grid">
+    <div class="card"><div class="number">01</div><h3>Professional</h3><p>Attention to detail in every service.</p></div>
+    <div class="card"><div class="number">02</div><h3>Quality</h3><p>Premium-focused car care and finishing.</p></div>
+    <div class="card"><div class="number">03</div><h3>Care</h3><p>Your vehicle is treated with care.</p></div>
+    <div class="card"><div class="number">04</div><h3>Local</h3><p>Proudly serving Udhampur and nearby areas.</p></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="section-title">
+    <small>OUR WORK</small>
+    <h2>Inside The Car Detalerz</h2>
+    <p>Replace these visual placeholders with your shop and vehicle photos.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><span>Premium Detailing Bay</span></div>
+    <div class="gallery-item"><span>Exterior Detailing</span></div>
+    <div class="gallery-item"><span>Paint Protection</span></div>
+    <div class="gallery-item"><span>Luxury Finish</span></div>
+    <div class="gallery-item"><span>Professional Car Care</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="section-title">
+    <small>REAL CUSTOMER FEEDBACK</small>
+    <h2>What Our Customers Say</h2>
+    <p>Trusted by customers for premium car detailing, paint protection and professional car care.</p>
+  </div>
+
+  <div class="review-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Excellent service...Best experience 🔥🎉"</p>
+      <div class="review-author">
+        <div class="review-avatar">R</div>
+        <div><h3>RS P Diaries</h3><span>Google Review</span></div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Have you visited The Car Detalerz? Share your experience and help other customers.</p>
+      <div class="review-author">
+        <div class="review-avatar">+</div>
+        <div><h3>Your Review</h3><span>Google Customer Review</span></div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Real customer reviews will be added here as your business receives more feedback.</p>
+      <div class="review-author">
+        <div class="review-avatar">+</div>
+        <div><h3>Future Customer</h3><span>Google Customer Review</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="review-button">
+    <a class="btn" href="https://www.google.com/search?q=The+Detailerz+Udhampur" target="_blank" rel="noopener">⭐ View More Google Reviews</a>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Ready To Make Your Car Shine?</h2>
+  <p>Call The Car Detalerz today and book your detailing service.</p>
+  <a class="btn" href="tel:6005516878">📞 6005516878</a>
+</section>
+
+<section id="contact">
+  <div class="section-title"><small>GET IN TOUCH</small><h2>Visit The Car Detalerz</h2></div>
+  <div class="contact">
+    <div class="contact-grid">
+      <div class="contact-card"><div class="icon">📍</div><h3>Our Location</h3><p>Dhar - Udhampur Rd,<br>Near Pahalwan Restaurant,<br>Rathore Nagar,<br>Udhampur, Jammu and Kashmir 182101</p></div>
+      <div class="contact-card"><div class="icon">📞</div><h3>Call Us</h3><p><a href="tel:6005516878">6005516878</a></p></div>
+      <div class="contact-card"><div class="icon">🌐</div><h3>Website</h3><p>www.thecardetalerz.com</p></div>
+    </div>
+    <div style="text-align:center;margin-top:35px">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dhar+Udhampur+Road+Rathore+Nagar+Udhampur+Jammu+Kashmir">📍 Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <strong>The Car Detalerz</strong>. All Rights Reserved.</p>
+  <p>Dhar - Udhampur Rd, Udhampur, Jammu and Kashmir 182101</p>
+</footer>
+
+</body>
+</html>
